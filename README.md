@@ -4,6 +4,10 @@ I design vehicle software: over-the-air updates, diagnostics, and cockpit comput
 
 I'm available for selected freelance and contract work. **[balupillai.com](https://balupillai.com)** has case studies and a way to book a call.
 
+## Open source
+
+I fixed a bug in [COVESA dlt-daemon](https://github.com/COVESA/dlt-daemon/pull/943), an open-source logging tool for vehicle software. After storage was switched on and off a few times, it stopped saving logs until it was restarted.
+
 ## What I've built here
 
 - **[podcast-video-engine](https://github.com/8vp/podcast-video-engine)** turns a podcast recording into an animated video, timed to the word. JavaScript, Python, three.js and ffmpeg.
